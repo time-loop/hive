@@ -6,6 +6,7 @@ coverage_badge.svg
 # Miscellaneous
 *.class
 *.lock
+!.github/workflows/actions.lock
 *.log
 *.pyc
 *.swp
